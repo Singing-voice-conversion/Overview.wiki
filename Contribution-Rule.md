@@ -75,7 +75,7 @@ All contributions will go through a review process:
 
 ### 🛠️ Code of Conduct
 
-We expect all contributors to adhere to our [Code of Conduct](CODE_OF_CONDUCT.md). Please ensure you are respectful and considerate in all interactions.
+We expect all contributors to adhere to our [Code of Conduct](Code-of-conduct). Please ensure you are respectful and considerate in all interactions.
 
 ## Getting Help
 
