@@ -6,6 +6,7 @@
 
 * [[Contribution Rule]]
 * [[Discussions]]
+* [[Licenses]]
 
 ## 👋🏻 For beginners
 
