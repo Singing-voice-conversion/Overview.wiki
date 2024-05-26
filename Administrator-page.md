@@ -1,6 +1,6 @@
 # Admin Page Guide
 
-<img alt="image" src="https://github.com/Singing-voice-conversion/Overview/assets/91870042/2547bd63-06bd-4cb0-acce-0a44594883e6">
+<img alt="image" src="https://github.com/Singing-voice-conversion/Overview/assets/91870042/46bce6b3-73bf-41ca-83f6-dfd510c927d4">
 
 <br><br>
 
