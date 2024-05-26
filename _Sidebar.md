@@ -20,6 +20,7 @@
 * [[Vocal Remover]]
 * [[Music Player]]
 * [[Registration]]
+* [[Administrator page]]
 
 ## 🧑‍💻 Developers
 
