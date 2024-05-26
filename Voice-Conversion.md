@@ -1,6 +1,14 @@
 ## RVC Model Voice Conversion
 
-The RVC (Real-time Voice Conversion) model is a core component of our voice conversion pipeline, designed to transform voices for various user-specific applications. Originally based on a web-based RVC inference notebook, the model has been adapted and enhanced to meet our specific requirements, including the integration of normalizing flow techniques for improved performance.
+The RVC (Retrieval Voice Conversion) model is a core component of our voice conversion pipeline, designed to transform voices for various user-specific applications. Originally based on a web-based RVC inference notebook, the model has been adapted and enhanced to meet our specific requirements, including the integration of normalizing flow techniques for improved performance.
+
+<div align="center">
+
+![image](https://github.com/Singing-voice-conversion/Overview/assets/91870042/1246cb45-632d-4335-819e-a1c2f9e206d4)
+
+_Process of Retrieval Voice Converison_
+
+</div>
 
 <br>
 
@@ -25,6 +33,13 @@ The RVC model must undergo both training and inference for each user-specific re
    - **Vocal Separation**: Using the UVR (Ultimate Vocal Remover) model, the vocals are separated from the instrumental (MR) track.
    - **Voice Conversion**: The separated vocals are then passed through the RVC model, where the voice conversion takes place.
    - **Merging**: The converted vocals are merged back with the original MR track, creating a final audio file that combines the instrumental with the newly converted vocals.
+
+<br>
+
+<div align="center">
+![image](https://github.com/Singing-voice-conversion/Overview/assets/91870042/10b155a0-bf9d-4dac-a8f5-1c6ac993f91a)
+
+</div>
 
 <br>
 
