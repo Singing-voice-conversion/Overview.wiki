@@ -5,6 +5,7 @@
 ## 🫱🏻‍🫲🏾 Community
 
 * [[Contribution Rule]]
+* [[Discussions]]
 
 ## 👋🏻 For beginners
 
