@@ -1,1 +1,38 @@
-sidebar1
+## 🏠 Home
+
+## 🫱🏻‍🫲🏾 Community
+
+* [[Contribution Rule]]
+
+## 👋🏻 For beginners
+
+* [[How to use 'singtome']]
+* [[Trouble shooting]]
+
+## ✨ Features
+
+* [[Voice Conversion]]
+* [[Vocal Remover]]
+* [[Music Player]]
+* [[Registration]]
+
+## 🧑‍💻 Developers
+
+### Frontend
+
+* [[Repository]]
+
+### Backend
+
+* [[Repository]]
+* [[User APIs]]
+* [[AI/ML APIs]]
+
+### AI
+
+* [[Repository]]
+* [[Ultimate Vocal Remover]]
+* [[Retrieval Voice Conversion]]
+
+
+
