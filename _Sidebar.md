@@ -1,6 +1,6 @@
 ## 🏠 Home
 
-* [[Welcome to singtome]]
+* [Welcome to singtome](Home)
 
 ## 🫱🏻‍🫲🏾 Community
 
