@@ -4,7 +4,7 @@ Thank you for considering contributing to our project! We welcome all kinds of c
 
 ## How to Contribute
 
-### Reporting Bugs
+### 🐞 Reporting Bugs
 
 If you find a bug, please report it by opening an issue in the GitHub repository. Please include:
 
@@ -13,7 +13,7 @@ If you find a bug, please report it by opening an issue in the GitHub repository
 - Steps to reproduce the issue.
 - Any relevant screenshots or logs.
 
-### Suggesting Features
+### ✨ Suggesting Features
 
 We are always looking for new ideas to improve our project. If you have a suggestion for a new feature, please open an issue and include:
 
@@ -21,7 +21,7 @@ We are always looking for new ideas to improve our project. If you have a sugges
 - A detailed description of the proposed feature.
 - Any potential use cases or examples.
 
-### Code Contributions
+### 🍻 Code Contributions
 
 We follow a standard Git workflow. Here’s how you can contribute code:
 
@@ -49,7 +49,7 @@ We follow a standard Git workflow. Here’s how you can contribute code:
     - A detailed description of the changes.
     - Any relevant issues or context.
 
-### Code Style
+### 🥰 Code Style
 
 Please ensure your code adheres to our coding standards:
 
@@ -57,7 +57,7 @@ Please ensure your code adheres to our coding standards:
 - Write clear, concise, and well-documented code.
 - Include comments to explain the logic and decisions behind complex sections.
 
-### Documentation
+### 📑 Documentation
 
 Contributions to documentation are highly valued. Please ensure that:
 
@@ -65,7 +65,7 @@ Contributions to documentation are highly valued. Please ensure that:
 - Any new features or changes are well-documented.
 - Code examples are included where applicable.
 
-### Review Process
+### 😎 Review Process
 
 All contributions will go through a review process:
 
@@ -73,7 +73,7 @@ All contributions will go through a review process:
 - Feedback will be provided, and changes may be requested.
 - Once approved, your pull request will be merged into the main branch.
 
-### Code of Conduct
+### 🛠️ Code of Conduct
 
 We expect all contributors to adhere to our [Code of Conduct](CODE_OF_CONDUCT.md). Please ensure you are respectful and considerate in all interactions.
 
