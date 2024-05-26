@@ -53,6 +53,13 @@ The vocal remover feature is an essential part of our audio processing pipeline.
 
 <br>
 
+### Other materials
+
+- [🖇️ Ultimate Vocal Remover official website](https://ultimatevocalremover.com/)
+- [🖇️ UVR Administrator usage](https://github.com/Singing-voice-conversion/Overview/wiki/Administrator-page#3-uvr-inference)
+
+<br>
+
 ### Contact
 
 For any inquiries or assistance regarding this feature, please contact us through the help channel.
