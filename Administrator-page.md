@@ -8,6 +8,17 @@ Welcome to the **Admin Page guide**. This document will help you understand how 
 
 <br>
 
+## Table of Contents
+
+- [1. Song Uploader](#1-song-uploader)
+- [2. Voice Uploader](#2-voice-uploader)
+- [3. UVR Inference](#3-uvr-inference)
+- [4. RVC Train](#4-rvc-train)
+- [5. RVC Inference](#5-rvc-inference)
+- [6. Merge Vocal & MR](#6-merge-vocal--mr)
+
+<br>
+
 ## 1. Song Uploader
 
 ![image](https://github.com/Singing-voice-conversion/Overview/assets/91870042/10b66842-7280-418a-970b-eeb4991ec617)
