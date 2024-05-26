@@ -46,6 +46,12 @@ The **UVR Inference** page allows you to run the UVR model on songs that have be
 2. **UVR Status Table**: Check the completion or in-progress status of UVR inference.
 3. **Send UVR Request**: If the endpoint is operational, send a UVR inference request for a selected song.
 
+### 🚨 WARNING:
+
+![image](https://github.com/Singing-voice-conversion/Overview/assets/91870042/e319ed9b-4431-4495-9891-f0424a45cd32)
+
+If the endpoint for inference is not running, it is not possible to send inference requests. Follow the instructions displayed to ensure that the endpoint for inference is created. Please verify that the AWS SageMaker endpoint is operational.
+
 <br>
 
 ## 4. RVC Train
@@ -89,5 +95,6 @@ The **Merge Handler** allows administrators to merge inference results from RVC 
 2. **Select Inference Result**: Choose an inference result to merge.
 3. **Merge**: Click the "Merge" button to start the merge process.
 
+<br>
 
 This guide provides a comprehensive overview of the functionalities available on the Singtome admin page. Follow the steps for each feature to effectively manage and utilize the provided tools. If you encounter any issues, refer to the troubleshooting section or contact support for assistance.
