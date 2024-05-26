@@ -4,16 +4,16 @@
 
 ## Introduction
 
-Welcome to the Singtome Wiki page!  
+Welcome to the Singtome Wiki page! 👋🏻   
 Here, we have compiled information for new users, developers, and guidelines for contributions.
 
 <br>
 
-Singtome is a project that synthesizes how existing album tracks would sound if sung by a different artist or even your own voice. Anyone can use it by signing up, and after submitting your voice, you'll receive the synthesized results in about 15 minutes! If you encounter any issues while using the service, please refer to the [[Trouble Shooting]] page, and if the problem persists, leave an issue, and we will assist you.
+Singtome is a project that **synthesizes how existing album tracks would sound if sung by a different artist or even your own voice**. Anyone can use it by signing up, and after submitting your voice, you'll receive the synthesized results in about 15 minutes! If you encounter any issues while using the service, please refer to the [[Trouble Shooting]] page, and if the problem persists, leave an issue, and we will assist you.
 
 <br>
 
-## Contribute
+## Contribution
 
 If you would like to contribute to the project, please refer to [here](). There are no restrictions or conditions for making contributions. However, please follow the contribution rules outlined [here]().
 
