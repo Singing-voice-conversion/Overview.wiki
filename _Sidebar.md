@@ -1,5 +1,7 @@
 ## 🏠 Home
 
+* [[Welcome to singtome]]
+
 ## 🫱🏻‍🫲🏾 Community
 
 * [[Contribution Rule]]
