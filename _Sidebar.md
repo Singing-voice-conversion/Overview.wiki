@@ -2,7 +2,7 @@
 
 * [Welcome to singtome](Home)
 
-## 🫱🏻‍🫲🏾 Community
+## 🏛️ Community
 
 * [[Contribution Rule]]
 * [[Code of conduct]]
@@ -22,7 +22,7 @@
 * [[Registration]]
 * [[Administrator page]]
 
-## 🧑‍💻 Developers
+## 🔨 Developers
 
 ### Frontend
 
