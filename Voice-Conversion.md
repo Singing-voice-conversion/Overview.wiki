@@ -83,6 +83,15 @@ The RVC model must undergo both training and inference for each user-specific re
 
 <br>
 
+### Other materials
+
+- [🖇️ Retrieval Voice Conversion](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI)
+- [🖇️ Administrator page RVC training](https://github.com/Singing-voice-conversion/Overview/wiki/Administrator-page#4-rvc-train)
+- [🖇️ Administrator page RVC inference](https://github.com/Singing-voice-conversion/Overview/wiki/Administrator-page#5-rvc-inference)
+- [🖇️ Ultimate Vocal Remover wiki](#Vocal-Remover)
+
+<br>
+
 ### Contact
 
 For any inquiries or assistance regarding the RVC model voice conversion, please contact us through the help channel.
