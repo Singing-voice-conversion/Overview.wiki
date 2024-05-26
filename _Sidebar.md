@@ -36,7 +36,7 @@
 
 ### AI
 
-* [[Repository]]
+* [Repository](https://github.com/Singing-voice-conversion/singtome-model)
 * [[Ultimate Vocal Remover]]
 * [[Retrieval Voice Conversion]]
 
