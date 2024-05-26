@@ -5,6 +5,7 @@
 ## 🫱🏻‍🫲🏾 Community
 
 * [[Contribution Rule]]
+* [[Code of conduct]]
 * [[Discussions]]
 * [[Licenses]]
 
