@@ -1,9 +1,10 @@
 # Admin Page Guide
 
-<img width="100%" alt="image" src="https://github.com/Singing-voice-conversion/Overview/assets/91870042/2547bd63-06bd-4cb0-acce-0a44594883e6">
+<img alt="image" src="https://github.com/Singing-voice-conversion/Overview/assets/91870042/2547bd63-06bd-4cb0-acce-0a44594883e6">
+
 <br>
 
-Welcome to the Admin Page guide. This document will help you understand how to use the admin page and its functionalities. The admin page is restricted to users with specific permissions and is not accessible to general users. Below are the main features provided on the admin page.
+Welcome to the **Admin Page guide**. This document will help you understand how to use the admin page and its functionalities. The admin page is restricted to users with specific permissions and is not accessible to general users. Below are the main features provided on the admin page.
 
 <br>
 
