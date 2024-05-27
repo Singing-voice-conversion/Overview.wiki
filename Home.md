@@ -15,7 +15,7 @@ Singtome is a project that **synthesizes how existing album tracks would sound i
 
 ## Contribution
 
-If you would like to contribute to the project, please refer to [here](). There are no restrictions or conditions for making contributions. However, please follow the contribution rules outlined [here]().
+If you would like to contribute to the project, please refer to [here](Contribution Rule). There are no restrictions or conditions for making contributions. However, please follow the contribution rules outlined [here](Contribution-Rule).
 
 <br>
 
