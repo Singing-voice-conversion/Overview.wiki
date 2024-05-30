@@ -31,6 +31,7 @@
 ### Backend
 
 * [Repository](https://github.com/Singing-voice-conversion/Backend)
+* [[Cloud Architecture]]
 
 ### AI
 
