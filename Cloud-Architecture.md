@@ -1,6 +1,6 @@
 # 🌐 Backend Cloud Architecture Overview
 
-> **This project leverages Amazon Web Services (AWS) for its entire pipeline.**  
+> **_This project leverages Amazon Web Services (AWS) for its entire pipeline._**  
 
 <br>
 
