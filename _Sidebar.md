@@ -31,8 +31,6 @@
 ### Backend
 
 * [[Repository]]
-* [[User APIs]]
-* [[AI/ML APIs]]
 
 ### AI
 
