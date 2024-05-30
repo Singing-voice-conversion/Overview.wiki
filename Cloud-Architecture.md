@@ -10,6 +10,8 @@
     <img width="100%" alt="image" src="https://github.com/Singing-voice-conversion/Overview/assets/91870042/a10cb430-25b6-43e8-ab76-a748dfb87cb0">
 </div>
 
+<br>
+
 ## 🧠 AWS SageMaker
 We use AWS SageMaker for model training and inference deployment. The models UVR, RVC_Train, and RVC_Inference are encapsulated as image files and instantiated within SageMaker. Endpoints created in SageMaker handle each request to execute the respective models.
 
