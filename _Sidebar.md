@@ -18,7 +18,6 @@
 
 * [[Voice Conversion]]
 * [[Vocal Remover]]
-* [[Music Player]]
 * [[Registration]]
 * [[Administrator page]]
 
