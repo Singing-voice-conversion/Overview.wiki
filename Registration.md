@@ -35,10 +35,6 @@ To ensure the security of your account, your password must meet the following co
 - Contains at least one numeric digit.
 - Includes at least one special character (e.g., !@#$%^&*).
 
-<div align="center">
-<img width="80%" alt="registration form image" src="https://github.com/Singing-voice-conversion/Overview/assets/91870042/60be6e37-9b11-4b8e-b97c-bedb4e6947e9">
-</div>
-
 ### 4. Agree to Terms and Conditions
 
 - Read through our terms and conditions. Check the box to agree to them. This is required to proceed with the registration.
