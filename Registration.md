@@ -43,22 +43,12 @@ To ensure the security of your account, your password must meet the following co
 
 - Read through our terms and conditions. Check the box to agree to them. This is required to proceed with the registration.
 
-### 5. Verify Your Email
-
-- After submitting the registration form, you will receive a verification email. Open the email and click on the verification link to activate your account. If you do not see the email, check your spam or junk folder.
-
 ### 6. Log In to Your New Account
 
-- Once your email is verified, return to the login page and enter your username and password to log in.
-
-<div align="center">
-<img width="80%" alt="login page image" src="https://github.com/Singing-voice-conversion/Overview/assets/91870042/ddb79e0d-ef64-4d7b-b5c3-002769971db3">
-</div>
+- Go to the login page and enter your username and password to log in.
 
 ## Troubleshooting Registration Issues
 
-### Issue: Did Not Receive Verification Email
-**Solution**: Check your spam or junk folder. If you still do not receive the email, click on the “Resend Verification Email” link on the login page.
 
 ### Issue: Username Already Taken
 **Solution**: Choose a different username. Usernames must be unique across our platform.
