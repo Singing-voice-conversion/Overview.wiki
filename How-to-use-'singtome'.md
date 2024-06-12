@@ -1,6 +1,6 @@
 # How to Use Our Service? 🌟
 
-Welcome to our service! This wiki page is designed to guide new users on how to navigate and make the most out of our website. If you’re visiting our website for the first time, you’ll encounter the following page. For login and registration instructions, please refer to the [Login / Register](#login--register) section below. The welcome page is divided into four main components: an advertisement and information banner at the top, and sections where you can check your synthesized music, liked music, and trained voices. Take your time to explore and enjoy our site!
+Welcome to our service! This wiki page is designed to guide new users on how to navigate and make the most out of our website. If you’re visiting our website for the first time, you’ll encounter the following page. For login and registration instructions, please refer to the [Login / Register](#login--register-) section below. The welcome page is divided into four main components: an advertisement and information banner at the top, and sections where you can check your synthesized music, liked music, and trained voices. Take your time to explore and enjoy our site!
 
 <div align="center">
 <img width="100%" alt="homepage image" src="https://github.com/Singing-voice-conversion/Overview/assets/91870042/f3b95efd-040b-40c2-a460-aa81057255ed">
