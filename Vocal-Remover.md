@@ -13,24 +13,17 @@ Vocal Remover is a powerful tool that processes an uploaded music track to extra
 1. **Log In to Your Account**
    - Before you start, ensure you are logged into your account. If you don't have an account yet, please [sign up](#login--register).
 
-2. **Navigate to the Vocal Remover Tab**
-   - On the main menu, click on the `Vocal Remover` tab to access the feature.
-
-<div align="center">
-<img width="80%" alt="vocal remover tab image" src="https://github.com/Singing-voice-conversion/Overview/assets/91870042/ddb79e0d-ef64-4d7b-b5c3-002769971db3">
-</div>
-
-3. **Upload the Music File**
+2. **Upload the Music File**
    - Upload the music file from which you want to remove the instrumental parts. Supported file formats include `.mp3` and `.wav`.
 
-4. **Automatic Processing**
+3. **Automatic Processing**
    - Once the file is uploaded, our backend server automatically processes the track to remove the MR and isolate the vocals. This process typically takes a few minutes depending on the file size.
 
 <div align="center">
 <img width="80%" alt="upload file image" src="https://github.com/Singing-voice-conversion/Overview/assets/91870042/60be6e37-9b11-4b8e-b97c-bedb4e6947e9">
 </div>
 
-5. **Download the Processed File**
+4. **Download the Processed File**
    - After processing, you will be able to download the file with isolated vocals. You can then use this file for various purposes such as creating acapella versions, remixes, or vocal analysis.
 
 ### Tips for Best Results
