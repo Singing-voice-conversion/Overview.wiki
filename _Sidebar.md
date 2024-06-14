@@ -8,6 +8,7 @@
 * [[Code of conduct]]
 * [[Discussions]]
 * [[Licenses]]
+* [[Process of our work]]
 
 ## 👋🏻 For beginners
 
