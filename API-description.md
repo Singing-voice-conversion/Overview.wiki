@@ -81,6 +81,8 @@ This section details the API endpoints available for interacting with the Sing-T
 
 
 <br>
+
 ---
-Author: HeeChang Chung
-Last modified: June 14. 2024
+
+_Author: HeeChang Chung_  
+_Last modified: June 14. 2024_
